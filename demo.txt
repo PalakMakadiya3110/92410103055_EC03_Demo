@@ -1,1 +1,1 @@
-<h3>Demo file for the exam<h3>
+<h3>Demo file<h3>
